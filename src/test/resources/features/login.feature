@@ -7,9 +7,12 @@ Funcionalidade: Login na Automation Exercise
     E preencho a senha "124578Teste"
     E clico no botão de login
     Então estou na página inicial
-    E clico em Products
-    Então deve ser exibido o produto na lista de produtos
     
-
-
+  Cenario: Produtos
+    Dado que estou na página index
+    E clico em Products
+    E clico em Women
+    E clico em Dress
+    E clico em View Product
+    Então estou no detalhamento do produto
  

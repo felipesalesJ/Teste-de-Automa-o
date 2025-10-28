@@ -2,7 +2,6 @@ package org.example.steps;
 
 import org.example.pages.IndexPage;
 import org.example.pages.LoginPage;
-import org.example.pages.ProductPage;
 import org.junit.jupiter.api.Assertions;
 
 import io.cucumber.java.es.Dado;
@@ -13,7 +12,6 @@ public class LoginSteps {
 
     private LoginPage loginPage = new LoginPage();
     private IndexPage indexPage = new IndexPage();
-    private ProductPage produtosPage = new ProductPage();
     
     @Dado("que estou na página de login")
     public void queEstouNaPaginaDeLogin() {
@@ -41,17 +39,6 @@ public class LoginSteps {
         Assertions.assertTrue(logado, "O usuário não foi logado com sucesso!");
         
         String nomeUsuario = indexPage.obterNomeUsuario();
-        System.out.println("✅ Login realizado com sucesso! Usuário: " + nomeUsuario);
-    }
-
-    @Quando("clico em Products")
-    public void clicarEmProdutos(){
-        indexPage.clicarEmProdutos();
-    }
-
-    @Então("deve ser exibido o produto na lista de produtos")
-    public void exibirProdutos()  throws InterruptedException {
-       boolean logado = produtosPage.produtoExibido();
-       Assertions.assertTrue(logado, "O produto não está sendo exibido!");
+        System.out.println("Login realizado com sucesso! Usuário: " + nomeUsuario);
     }
 }

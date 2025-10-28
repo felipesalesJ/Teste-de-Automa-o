@@ -5,7 +5,7 @@ import org.openqa.selenium.By;
 public class IndexPage extends BasePage{
     private final By mensagemLogado = By.xpath("//a[contains(., 'Logged in as')]");
     private final By nomeUsuario = By.xpath("//a[contains(., 'Logged in as')]/b");
-    private final By linkProdutos = By.cssSelector("a[href='/products']");
+    private final By linkProdutos = By.cssSelector("a[href='/products']");    
 
     public boolean usuarioEstaLogado() {
         try {

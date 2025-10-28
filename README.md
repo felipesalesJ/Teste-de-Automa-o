@@ -5,7 +5,7 @@
     Configure a variável de ambiente JAVA_HOME:
 
     Abra "Variáveis de Ambiente"
-    Crie JAVA_HOME apontando para: C:\Program Files\Java\jdk-21 (ajuste conforme sua versão)
+    Crie JAVA_HOME apontando para: C:\Program Files\Java\jdk-25
     Adicione ao Path: %JAVA_HOME%\bin
 
 
